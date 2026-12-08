@@ -40,6 +40,18 @@
       "created_at": "2026-12-08T19:19:12.818Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "feb41731-4ac1-4721-afac-a949d0159b9b",
+      "role": "agent",
+      "content": "No, I cannot see your GitHub account or list your public repositories from here.\n\nIn this workspace:\n- No Git remotes are configured (`git remote -v` is empty), and local Git config has no GitHub account or remote details.\n- The GitHub CLI (`gh`) is not installed.\n\nConnecting your GitHub account happens in the app itself rather than exposing your account's repository list to me. If you want to connect a repository for this project, tap the GitHub mark at the top of the chat and the app will handle syncing your project history there.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "31991c02-d7d9-43a1-aa29-13d2f331e396",
+      "created_at": "2026-12-08T19:19:25.133Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
